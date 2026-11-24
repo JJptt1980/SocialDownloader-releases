@@ -49,6 +49,13 @@ Facebook、Threads、X 的公開影片。Instagram 部分內容需要在 App 內
 apksigner verify --print-certs SocialDownloader-x.y.z-release.apk
 ```
 
+## 問題回報
+
+使用上有問題、某支影片下載失敗，或有建議，歡迎到 JJptt Facebook 粉專留言或私訊反應：
+https://www.facebook.com/1466948699840024
+
+下載失敗時，可以先在 App 裡按「複製除錯資訊」，一起貼給我們，比較快找到原因。
+
 ## 關於這個 repository
 
 這裡只放已簽章的 release APK 與說明，App 內更新會讀取這裡的最新版本。
