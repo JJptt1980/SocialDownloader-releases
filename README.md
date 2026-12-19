@@ -2,6 +2,8 @@
 
 <h1 align="center">Social Downloader</h1>
 
+[![作者首頁](https://img.shields.io/badge/%E4%BD%9C%E8%80%85%E9%A6%96%E9%A0%81-jjptt1980.github.io-0A84FF)](https://jjptt1980.github.io/)
+
 <p align="center"><b>簡單下載，就該如此。</b><br>Share. Download.</p>
 
 <p align="center"><a href="https://github.com/JJptt1980/SocialDownloader-releases/releases/latest"><b>下載最新版 APK</b></a></p>
